@@ -102,7 +102,7 @@ This class defines how many journey items are to be displayed in JourneyFragment
 ### Google Maps API setup
 This is really simple. All you need to do is:
 1. Go to [Google Cloud Platform](https://console.cloud.google.com/) and create an account.
-2. Create a project for Android SDK and get your Google maps key.
+2. Create a project for [Android SDK](https://console.cloud.google.com/apis/library/maps-android-backend.googleapis.com) and get your Google maps key.
 3. Then in strings.xml, paste the API key in the following format:
 
 &lt;string name="google_maps_key"&gt;*Paste your API Key here*&lt;/string&gt;
